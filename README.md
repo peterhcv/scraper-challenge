@@ -2,6 +2,8 @@
 
 Scraper en TypeScript que extrae resoluciones del portal de jurisprudencia del Poder Judicial del Perú ([jurisprudencia.pj.gob.pe](https://jurisprudencia.pj.gob.pe/jurisprudenciaweb/faces/page/resultado.xhtml)) usando únicamente peticiones HTTP (`axios`) y parsing HTML (`cheerio`), sin automatización de navegador.
 
+> ⚠️ **Nota importante sobre la conexión:** El portal del Poder Judicial de Perú cuenta con restricciones geográficas. Para ejecutar este scraper con éxito fuera de Perú, es estrictamente necesario tener una VPN conectada a un servidor peruano. De lo contrario, las peticiones HTTP iniciales (`initSession`) resultarán en un timeout o bloqueo por parte del firewall del Estado.
+
 ## Inicio rápido
 
 ```bash
